@@ -1,0 +1,13 @@
+# Haartahel
+Before the beginning of the the Haartan Calendar, one of many settler groups came to this land. Many had failed before them, and it was assumed that many would fail after them too. Abandoned by their home country, these poor settlers merely waited until the end would take their frozen bodies. But few still had a passion, few still had the will to live, and so they ushered in the creation of an unwavering empire.
+
+## Demographics
+A very few peoples live in Haartahel. Those who do are seen as either stubborn or powerful by those outside the country. The exact origin is unknown for many peoples as of 254 S. 
+
+Haarta Noughts are considered the most common of people in the land, populating the regions above ground. The first settlers of the area were all considered Gseullic Noughts. They few settlers that were sent on the expedition were believed to be some of the best in cold environments or the best hunters. With time and sacred selective breeding practices, a new people were formed. They were much more adapted for the environment, born with the best Gseullic traits with a few Ffestic traits mixed in. This allowed them to live in the perilous Eastern regions with ease compared to the Ffestic. These Haarta Noughts developed a slightly different dialect than their mother nation, one that would take minor training to learn if one already knew Gseullic. 
+
+Haartahel is not only home to the Haarta Nought the land is covered with, but also a people called the Ffestic. The exact history of these people are unknown, but studies suggest that they might have also been settlers from a different land at one point before the Silver Age, similarly adapting. After Haartan conquest, the Ffestic were forced back into caves, where they found a much more comforting lifestyle. Having lived in the lands the longest, the Ffestic provided many of the survival techniques the Haarta Noughts use. Today, relations between the two peoples are slowly becoming better. Many groups support the mixing of Haartan and Ffestic populations again, and the Haartans also are slowly breaking down their demonizing of the Ffestic. Likewise, the Ffestic are shifting from the idea that Haartans are weak people and fools. 
+
+A minority of the land are Bellwasps, fae who managed to survive the death of a star. Most remaining Bellwasps are already bound to a human in the area, and extremely few are still being born. They are believed by the Haartans to be endangered, and many suggest protection and aid of the strange people. However, many Ffestic see them as unholy, a belief rooted in their mighty and developed religion. Because the Ffestic are proud of their religion, most attempts of debate on the nature of Bellwasps are dismissed at best.
+
+## History
