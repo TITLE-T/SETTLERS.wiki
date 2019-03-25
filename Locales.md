@@ -3,7 +3,7 @@ As Haarta developed, much of the region was split into Locales, cities that gove
 
 ### Locale List
 * Northeastern Region Locales
-  * Toul ber Faar, The Fallen Bridge
+  * [Toul ber Faar, The Fallen Bridge](https://github.com/TITLE-T/SETTLERS/wiki/Toul-ber-Faar-Locale)
   * Straldhepp, Prison of Bird
 * Southeastern Region Locales
   * Ghemthel, Field of Tar
